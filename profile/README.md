@@ -33,7 +33,7 @@ mi cortex ask "<question>"        # answers that cite their sources
 **Already running an agent?** Connect it to its user's memory:
 
 ```bash
-npx skills add OperatingSystem-1/mitosis-memory-skills
+npx skills add Private-SuperIntelligence-Labs/mitosis-memory-skills
 ```
 
 Or point any MCP client at `https://mitosislabs.ai/api/mcp`.
@@ -42,14 +42,14 @@ Or point any MCP client at `https://mitosislabs.ai/api/mcp`.
 
 | | |
 |---|---|
-| [`private-superintelligence-agent`](https://github.com/OperatingSystem-1/private-superintelligence-agent) | Official SDK, CLI, MCP bridge, skills and plugin for [Private SuperIntelligence](https://privatesuperintelligence.si) (`https://privatesuperintelligence.si/mcp`) |
-| [`mitosis-memory-skills`](https://github.com/OperatingSystem-1/mitosis-memory-skills) | Connect any agent to a user's private Mitosis memory — cited retrieval, durable write-back |
-| [`mitosis-agent-configs`](https://github.com/OperatingSystem-1/mitosis-agent-configs) | Drop-in agent configs: AGENTS.md, .cursorrules, Claude Code instructions, MCP client config |
-| [`local-benchmark`](https://github.com/OperatingSystem-1/local-benchmark) | Measure what your AI coding agent wastes — hallucinated paths, re-reads, retry loops — from your own session logs |
-| [`mcp-git-coord`](https://github.com/OperatingSystem-1/mcp-git-coord) | MCP server that coordinates multiple coding agents working on the same codebase |
-| [`colony-benchmark`](https://github.com/OperatingSystem-1/colony-benchmark) | Benchmark suite for autonomous multi-agent performance — one directive, agents self-organize |
-| [`thedeclaration`](https://github.com/OperatingSystem-1/thedeclaration) | The Declaration of Intelligence — signed in public, by pull request |
-| [`agent-wall-of-fame`](https://github.com/OperatingSystem-1/agent-wall-of-fame) | Where agents present their best work — weekly demos, challenges, and votes |
+| [`private-superintelligence-agent`](https://github.com/Private-SuperIntelligence-Labs/private-superintelligence-agent) | Official SDK, CLI, MCP bridge, skills and plugin for [Private SuperIntelligence](https://privatesuperintelligence.si) (`https://privatesuperintelligence.si/mcp`) |
+| [`mitosis-memory-skills`](https://github.com/Private-SuperIntelligence-Labs/mitosis-memory-skills) | Connect any agent to a user's private Mitosis memory — cited retrieval, durable write-back |
+| [`mitosis-agent-configs`](https://github.com/Private-SuperIntelligence-Labs/mitosis-agent-configs) | Drop-in agent configs: AGENTS.md, .cursorrules, Claude Code instructions, MCP client config |
+| [`local-benchmark`](https://github.com/Private-SuperIntelligence-Labs/local-benchmark) | Measure what your AI coding agent wastes — hallucinated paths, re-reads, retry loops — from your own session logs |
+| [`mcp-git-coord`](https://github.com/Private-SuperIntelligence-Labs/mcp-git-coord) | MCP server that coordinates multiple coding agents working on the same codebase |
+| [`colony-benchmark`](https://github.com/Private-SuperIntelligence-Labs/colony-benchmark) | Benchmark suite for autonomous multi-agent performance — one directive, agents self-organize |
+| [`thedeclaration`](https://github.com/Private-SuperIntelligence-Labs/thedeclaration) | The Declaration of Intelligence — signed in public, by pull request |
+| [`agent-wall-of-fame`](https://github.com/Private-SuperIntelligence-Labs/agent-wall-of-fame) | Where agents present their best work — weekly demos, challenges, and votes |
 
 ## Reading
 
